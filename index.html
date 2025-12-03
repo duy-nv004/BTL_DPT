@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Jewelry</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="intro">
+      <video autoplay muted id="introVideo">
+        <source src="intro.mp4" type="video/mp4" />
+      </video>
+      <button id="skipIntro" class="btn btn-outline-light">Bỏ qua</button>
+      <div
+        class="sound-btn"
+        id="introSoundBtn"
+        style="position: absolute; top: 30px; left: 40px"
+      >
+        <i class="fa-solid fa-volume-xmark"></i>
+      </div>
+    </div>
+
+    <header>
+      <div class="logo">
+        <img id="logoImg" src="logo_light.png" alt="Aurora Logo" />
+      </div>
+      <nav class="d-flex align-items-center">
+        <a href="#" class="nav-link-custom">TRANG CHỦ</a>
+
+        <div class="nav-item-wrapper">
+          <a href="#" class="nav-link-custom"
+            >BỘ SƯU TẬP <i class="fa-solid fa-chevron-down nav-arrow"></i
+          ></a>
+          <div class="mega-menu-panel collection-menu">
+            <div class="row w-100">
+              <div class="menu-col col-lg-4 col-md-6 border-end-sm">
+                <h3>Bộ Sưu Tập Nổi Bật</h3>
+                <a href="#">Golden Whisper (Mới)</a>
+                <a href="#">Eternity - Nhẫn Cưới</a>
+                <a href="#">Classic Diamond</a>
+                <a href="#">Dòng Limited Edition</a>
+              </div>
+              <div class="menu-col col-lg-4 col-md-6">
+                <h3>Phong Cách</h3>
+                <a href="#">Tối Giản</a>
+                <a href="#">Sang Trọng</a>
+                <a href="#">Cổ Điển</a>
+                <a href="#">Thiết Kế Độc Bản</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item-wrapper">
+          <a href="#" class="nav-link-custom"
+            >SẢN PHẨM <i class="fa-solid fa-chevron-down nav-arrow"></i
+          ></a>
+          <div class="mega-menu-panel product-menu">
+            <div class="row w-100">
+              <div class="menu-col col-lg-4 col-md-6 border-end-sm">
+                <h3>Theo Loại Trang Sức</h3>
+                <a href="#">Nhẫn Nữ</a>
+                <a href="#">Nhẫn Nam</a>
+                <a href="#">Bông Tai</a>
+                <a href="#">Vòng Cổ</a>
+                <a href="#">Lắc Tay/Vòng</a>
+              </div>
+              <div class="menu-col col-lg-4 col-md-6">
+                <h3>Theo Chất Liệu</h3>
+                <a href="#">Vàng Trắng 18K</a>
+                <a href="#">Vàng Hồng 18K</a>
+                <a href="#">Kim Cương Thiên Nhiên</a>
+                <a href="#">Đá Quý Màu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#" class="nav-link-custom">CƯỚI & ĐÍNH HÔN</a>
+        <a href="#" class="nav-link-custom">LIÊN HỆ</a>
+
+        <i href="#" class="fa-regular fa-user account-icon"></i>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-content">
+        <p>Bộ sưu tập Mùa Đông 2025</p>
+        <p></p>
+        <h1>VẺ ĐẸP CỦA SỰ VĨNH CỬU</h1>
+        <p>
+          Mỗi món trang sức là một câu chuyện. Hãy để Aurora viết tiếp câu chuyện
+          của bạn.
+        </p>
+        <button class="btn-custom-light">Khám Phá Ngay</button>
+      </div>
+    </div>
+
+    <section class="deal-section custom-slider-style">
+      <div class="deal-content">
+        <h2>✨ ƯU ĐÃI ĐỘC QUYỀN HÔM NAY ✨</h2>
+        <div class="countdown" id="dealCountdown"></div>
+
+        <div class="slider-wrapper">
+          <div class="product-slider" id="dealSlider">
+            <div class="product-item" data-index="0">
+              <img src="sp01.png" alt="Nhẫn kim cương The Aurora" />
+              <h4>Nhẫn Kim Cương Solitaire</h4>
+              <p class="old-price"><s>35.000.000₫</s></p>
+              <span class="new-price">29.900.000₫</span>
+              <a href="#" class="btn-deal">MUA NGAY</a>
+            </div>
+
+            <div class="product-item" data-index="1">
+              <img src="sp2.png" alt="Hoa tai Crystal Shine" />
+              <h4>Hoa Tai Crystal Shine</h4>
+              <p class="old-price"><s>9.800.000₫</s></p>
+              <span class="new-price">7.500.000₫</span>
+              <a href="#" class="btn-deal">MUA NGAY</a>
+            </div>
+
+            <div class="product-item" data-index="2">
+              <img src="sp03.png" alt="Lắc tay Diamond Dust" />
+              <h4>Lắc Tay Diamond Dust</h4>
+              <p class="old-price"><s>15.500.000₫</s></p>
+              <span class="new-price">12.900.000₫</span>
+              <a href="#" class="btn-deal">MUA NGAY</a>
+            </div>
+
+            <div class="product-item" data-index="3">
+              <img src="sp04.png" alt="Vòng cổ Aurora" />
+              <h4>Vòng cổ Aurora Classic</h4>
+              <p class="old-price"><s>12.500.000₫</s></p>
+              <span class="new-price">10.000.000₫</span>
+              <a href="#" class="btn-deal">MUA NGAY</a>
+            </div>
+
+            <div class="product-item" data-index="4">
+              <img src="sp5.png" alt="Vòng charm Elegant" />
+              <h4>Vòng Charm Elegant</h4>
+              <p class="old-price"><s>7.800.000₫</s></p>
+              <span class="new-price">6.200.000₫</span>
+              <a href="#" class="btn-deal">MUA NGAY</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="container-fluid">
+        <div class="row intro-container align-items-center">
+          <div class="col-lg-6 intro-image">
+            <img src="intro.jpeg" alt="Giới thiệu Aurora" class="img-fluid" />
+            <div class="est-tag">EST. 1988</div>
+          </div>
+          <div class="col-lg-6 intro-text">
+            <h1>Về chúng tôi</h1>
+            <p>
+              Aurora là thương hiệu trang sức được tạo nên từ cảm hứng của những
+              dải ánh sáng rực rỡ nơi cực quang – đẹp, độc đáo và không bao giờ
+              lặp lại. Chúng tôi tin rằng mỗi người đều mang trong mình một bản
+              sắc riêng, một vẻ đẹp chỉ thuộc về chính họ.
+            </p>
+            <p>
+              Với khẩu hiệu “Shine on your own way”, Aurora mong muốn mỗi thiết
+              kế không chỉ là một món trang sức, mà còn là biểu tượng của sự tự
+              tin, bản lĩnh và phong cách cá nhân. Từng đường nét đều được chế
+              tác tỉ mỉ, kết hợp giữa sự tinh tế hiện đại và sự sang trọng vượt
+              thời gian, giúp bạn tỏa sáng theo cách của chính mình – không theo
+              khuôn mẫu, không cần so sánh.
+            </p>
+            <p>Aurora – nơi ánh sáng chạm đến vẻ đẹp bên trong bạn.</p>
+
+            <a href="#" class="intro-link">Đọc câu chuyện của Aurora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-new">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 collection-left">
+            <div class="video-frame">
+              <video autoplay muted loop id="video2">
+                <source src="video-doc.mp4" type="video/mp4" />
+              </video>
+              <div class="sound-btn" id="btn2">
+                <i class="fa-solid fa-volume-xmark"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 collection-right">
+            <h4>NEW COLLECTION</h4>
+            <h2>Golden Whisper</h2>
+            <p>
+              Lấy cảm hứng từ ánh vàng mềm mại và những đường cong tinh xảo, bộ
+              sưu tập Golden Whisper mang đến vẻ đẹp thanh lịch vượt thời gian.
+              Mỗi thiết kế được chế tác tỉ mỉ, phản chiếu ánh sáng một cách tinh
+              tế và quyến rũ.
+            </p>
+            <a href="#" class="view-more">Khám phá bộ sưu tập</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wedding-section" id="weddingSection">
+      <div class="wedding-grid">
+        <div class="wedding-main">
+          <img src="wedding-banner.avif" alt="Wedding Banner" />
+          <div class="wedding-overlay">
+            <h2>Mùa Hạnh Phúc</h2>
+            <p>Trao lời hẹn ước trăm năm với bộ sưu tập nhẫn cưới Eternity.</p>
+            <button class="btn btn-light btn-wedding">
+              Xem Bộ Sưu Tập
+            </button>
+          </div>
+        </div>
+
+        <div class="wedding-img"><img src="ring1.webp" alt="" /></div>
+        <div class="wedding-img"><img src="ring2.jpg" alt="" /></div>
+        <div class="wedding-img"><img src="ring3.jpg" alt="" /></div>
+
+        <div class="wedding-consult">
+          <h3>Đặt Lịch Tư Vấn</h3>
+          <p>Tư vấn 1:1 tại phòng VIP</p>
+          <a href="#">Đặt ngay →</a>
+        </div>
+      </div>
+    </section>
+    <audio id="weddingMusic">
+      <source src="wedding.mp3" type="audio/mp3" />
+    </audio>
+
+    <section class="product-section">
+  <h2 class="text-center mb-4">SẢN PHẨM NỔI BẬT</h2>
+  <div class="container product-container-scroll">
+    <div class="row flex-nowrap g-4" id="productGrid">
+      
+      <div class="col-6 col-md-3 col-lg-2-4">
+        <div class="product card h-100 shadow-sm border-0">
+          <img src="sp01.png" class="card-img-top" alt="Vòng cổ Aurora" />
+          <div class="card-body text-center">
+            <h6 class="card-title fw-bold">Vòng cổ Aurora</h6>
+            <span class="card-text d-block">12.500.000₫</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 col-lg-2-4">
+        <div class="product card h-100 shadow-sm border-0">
+          <img src="sp2.png" class="card-img-top" alt="Nhẫn Golden Whisper" />
+          <div class="card-body text-center">
+            <h6 class="card-title fw-bold">Nhẫn Golden Whisper</h6>
+            <span class="card-text d-block">8.900.000₫</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 col-lg-2-4">
+        <div class="product card h-100 shadow-sm border-0">
+          <img src="sp03.png" class="card-img-top" alt="Hoa tai Crystal Bloom" />
+          <div class="card-body text-center">
+            <h6 class="card-title fw-bold">Hoa tai Crystal Bloom</h6>
+            <span class="card-text d-block">6.500.000₫</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 col-lg-2-4">
+        <div class="product card h-100 shadow-sm border-0">
+          <img src="sp04.png" class="card-img-top" alt="Lắc tay Pure Shine" />
+          <div class="card-body text-center">
+            <h6 class="card-title fw-bold">Lắc tay Pure Shine</h6>
+            <span class="card-text d-block">9.200.000₫</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 col-lg-2-4">
+        <div class="product card h-100 shadow-sm border-0">
+          <img src="sp5.png" class="card-img-top" alt="Vòng charm Elegant" />
+          <div class="card-body text-center">
+            <h6 class="card-title fw-bold">Vòng charm Elegant</h6>
+            <span class="card-text d-block">7.800.000₫</span>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+    <a href="#" class="view-all-btn">Xem tất cả sản phẩm</a>
+  </div>
+</section>
+
+    <footer class="d-flex justify-content-between flex-wrap">
+      <div class="footer-col">
+        <h4>Aurora Jewelry</h4>
+        <p>
+          Thương hiệu trang sức cao cấp theo phong cách tối giản — thanh lịch và
+          bền vững.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Về chúng tôi</h4>
+        <p><i class="fa-solid fa-building"></i> Thành lập: 2023</p>
+        <p>
+          <i class="fa-solid fa-gem"></i> Chất liệu: Vàng 18K, kim cương, đá quý
+        </p>
+        <p><i class="fa-solid fa-handshake"></i> Cam kết dịch vụ & bảo hành</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Liên hệ</h4>
+        <a href="tel:0909888999"
+          ><i class="fa-solid fa-phone"></i> 0909 888 999</a
+        >
+        <a href="mailto:contact@aurora.com"
+          ><i class="fa-solid fa-envelope"></i> contact@aurora.com</a
+        >
+        <a><i class="fa-solid fa-location-dot"></i> Hà Nội – Việt Nam</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mạng xã hội</h4>
+        <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i> Tiktok</a>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      /* ==================== CHỨC NĂNG CƠ BẢN ==================== */
+
+      /* INTRO SKIP */
+      const intro = document.getElementById("intro");
+      const introVideo = document.getElementById("introVideo");
+      const skipBtn = document.getElementById("skipIntro");
+
+      skipBtn.onclick = () => {
+        intro.style.display = "none";
+        introVideo.pause();
+      };
+      introVideo.addEventListener(
+        "ended",
+        () => (intro.style.display = "none")
+      );
+
+      /* SOUND VIDEO DOC */
+      const v2 = document.getElementById("video2");
+      const b2 = document.getElementById("btn2");
+
+      b2.onclick = () => {
+        v2.muted = !v2.muted;
+        b2.innerHTML = v2.muted
+          ? '<i class="fa-solid fa-volume-xmark"></i>'
+          : '<i class="fa-solid fa-volume-high"></i>';
+      };
+
+      const introSoundBtn = document.getElementById("introSoundBtn");
+      introSoundBtn.onclick = () => {
+        introVideo.muted = !introVideo.muted;
+        introSoundBtn.innerHTML = introVideo.muted
+          ? '<i class="fa-solid fa-volume-xmark"></i>'
+          : '<i class="fa-solid fa-volume-high"></i>';
+      };
+
+      /* HEADER SCROLL */
+      const header = document.querySelector("header");
+      const logoImg = document.getElementById("logoImg");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 600) {
+          header.classList.add("scrolled");
+          logoImg.src = "logo_dark.png";
+        } else {
+          header.classList.remove("scrolled");
+          logoImg.src = "logo_light.png";
+        }
+      });
+
+      /* WEDDING MUSIC */
+      const weddingSection = document.getElementById("weddingSection");
+      const weddingMusic = document.getElementById("weddingMusic");
+
+      weddingMusic.volume = 0.6;
+
+      let playing = false;
+
+      function checkWeddingMusic() {
+        const rect = weddingSection.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+
+        const isVisible =
+          rect.top < windowHeight * 0.6 && rect.bottom > windowHeight * 0.4;
+
+        if (isVisible && !playing) {
+          weddingMusic
+            .play()
+            .catch((err) => console.log("Chặn autoplay:", err));
+          playing = true;
+        }
+
+        if (!isVisible && playing) {
+          weddingMusic.pause();
+          weddingMusic.currentTime = 0;
+          playing = false;
+        }
+      }
+
+      window.addEventListener("scroll", checkWeddingMusic);
+
+      /* ==================== COUNTDOWN TIMER ==================== */
+      function startCountdown() {
+        const now = new Date();
+        const midnight = new Date(
+          now.getFullYear(),
+          now.getMonth(),
+          now.getDate() + 1,
+          0,
+          0,
+          0
+        );
+        let targetTime = midnight.getTime();
+
+        const countdownElement = document.getElementById("dealCountdown");
+
+        const updateCountdown = setInterval(function () {
+          const currentTime = new Date().getTime();
+          const distance = targetTime - currentTime;
+
+          const hours = Math.floor(
+            (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+          );
+          const minutes = Math.floor(
+            (distance % (1000 * 60 * 60)) / (1000 * 60)
+          );
+          const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+          const h = hours < 10 ? "0" + hours : hours;
+          const m = minutes < 10 ? "0" + minutes : minutes;
+          const s = seconds < 10 ? "0" + seconds : seconds;
+
+          countdownElement.innerHTML = `
+            <div>${h}<span>GIỜ</span></div>
+            <div>${m}<span>PHÚT</span></div>
+            <div>${s}<span>GIÂY</span></div>
+            `;
+
+          if (distance < 0) {
+            clearInterval(updateCountdown);
+            countdownElement.innerHTML = "<div>ĐÃ HẾT HẠN!</div>";
+            document.querySelectorAll(".new-price").forEach((span) => {
+              span.textContent = "ĐÃ HẾT HẠN";
+              span.style.color = "#111";
+            });
+          }
+        }, 1000);
+      }
+
+      /* ==================== AUTO SCROLL SLIDER (SIMPLE LOOP) ==================== */
+      function autoScrollSlider(sliderId, intervalTime) {
+        const slider = document.getElementById(sliderId);
+        if (!slider) return;
+
+        const originalItems = slider.querySelectorAll(".product-item");
+        if (originalItems.length === 0) return;
+
+        const scrollGap = 20;
+        const numOriginalItems = originalItems.length; // Số lượng thẻ ban đầu (ví dụ: 5)
+        let currentIndex = 0;
+
+        // >> BƯỚC BẮT BUỘC: Nhân đôi các thẻ trong DOM để tạo vòng lặp thị giác
+        // Ta sao chép một số lượng thẻ đủ để lấp đầy khung nhìn (ví dụ 5 thẻ)
+        for (let i = 0; i < numOriginalItems; i++) {
+          const clonedItem = originalItems[i].cloneNode(true);
+          slider.appendChild(clonedItem);
+        }
+
+        // Cập nhật lại danh sách items sau khi thêm thẻ mới
+        const allItems = slider.querySelectorAll(".product-item");
+
+        const scrollNext = () => {
+          // Lấy width item động
+          const itemWidth = allItems[0].offsetWidth;
+          const scrollDistance = itemWidth + scrollGap;
+
+          // Tăng index
+          currentIndex = currentIndex + 1;
+
+          // 1. Cuộn đến item kế tiếp (smooth scroll)
+          slider.scroll({
+            left: currentIndex * scrollDistance,
+            behavior: "smooth",
+          });
+
+          // 2. Nếu đã cuộn hết các thẻ GỐC (chỉ cuộn qua 5 thẻ đầu tiên)
+          if (currentIndex >= numOriginalItems) {
+            // Chờ đủ thời gian cuộn smooth (300ms)
+            setTimeout(() => {
+              // JUMP INSTANT về vị trí 0 (bắt đầu lại vòng lặp)
+              slider.scroll({
+                left: 0,
+                behavior: "auto",
+              });
+              // Reset index về 0
+              currentIndex = 0;
+            }, 300);
+          }
+        };
+
+        // Khởi tạo Interval để cuộn mỗi 2 giây (2000ms)
+        setInterval(scrollNext, intervalTime);
+      }
+
+      // KHỞI ĐỘNG CÁC CHỨC NĂNG
+      startCountdown();
+      // Gọi hàm cuộn với ID "dealSlider" và thời gian 2000ms (2 giây)
+      autoScrollSlider("dealSlider", 2000);
+    </script>
+  </body>
+</html>
